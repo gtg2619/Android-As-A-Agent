@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Twin sleek antennas -->
+    <path
+        android:pathData="M42,36 L35,25"
+        android:strokeWidth="3.2"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M66,36 L73,25"
+        android:strokeWidth="3.2"
+        android:strokeColor="#818CF8"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#7DD3FC"
+        android:pathData="M35,25 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0" />
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M73,25 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0" />
+
+    <!-- Agent head / chassis rounded hexagon-capsule -->
+    <path android:pathData="M32,42 C32,35 41,31 54,31 C67,31 76,35 76,42 L76,65 C76,72 67,77 54,77 C41,77 32,72 32,65 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="76"
+                android:endY="77"
+                android:startX="32"
+                android:startY="31"
+                android:type="linear">
+                <item android:color="#38BDF8" android:offset="0.0" />
+                <item android:color="#6366F1" android:offset="0.58" />
+                <item android:color="#A855F7" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Dark neural visor -->
+    <path
+        android:fillColor="#09111F"
+        android:pathData="M38,45 C38,42.5 40,40.5 42.5,40.5 L65.5,40.5 C68,40.5 70,42.5 70,45 L70,58 C70,60.5 68,62.5 65.5,62.5 L42.5,62.5 C40,62.5 38,60.5 38,58 Z" />
+
+    <!-- Left & Right expressive glowing eyes -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M46.5,51.5 m-3.6,0 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0" />
+    <path
+        android:fillColor="#C084FC"
+        android:pathData="M61.5,51.5 m-3.6,0 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0" />
+
+    <!-- Central AI spark / terminal chevron below visor -->
+    <path
+        android:pathData="M47,69 L54,66.5 L61,69"
+        android:strokeWidth="2.4"
+        android:strokeColor="#E0F2FE"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Floating side node accents -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M24,54 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M84,54 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+</vector>

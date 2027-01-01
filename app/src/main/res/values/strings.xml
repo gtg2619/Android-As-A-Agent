@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android-As-A-Agent</string>
+    <string name="accessibility_service_label">Android-As-A-Agent UI Bridge</string>
+    <string name="accessibility_service_description">Provides real-time UI hierarchy inspection and assisted automation for Android-As-A-Agent.</string>
+</resources>
